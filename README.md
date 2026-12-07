@@ -29,6 +29,6 @@ The menu lists the four tasks. Tap one to open it and use the back button (or th
 
 ## Other files
 
-- The written report is submitted separately as `SEN313_Assignment_David_Coker_Aizebioje.docx`.
+- The written report is submitted on Google Classroom as `SEN313_Assignment_David_Coker_Aizebioje.docx`, with a link to this repo.
 - `docs/screenshots/` holds the screenshots from the iOS Simulator and the Android emulator used in the report.
 - Simulator and emulator numbers are not the same as a real phone. Measure on a real device for final figures.
